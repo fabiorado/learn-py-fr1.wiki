@@ -24,6 +24,8 @@ Multi platform application (iOS, Android, Web) to facilitate the interaction bet
 - How to isolate the layers in this architecture ?
 - Learn how to program in TDD !!!
 - What database ? (offline/async) (SqlLite, MongoDB, MySQL)
+  - Verify : Offline First software engineering principle
+  - 
 - How to implement security (user data)
 - How to implement translation (English, French, Portuguese)
 
@@ -55,10 +57,12 @@ Multi platform application (iOS, Android, Web) to facilitate the interaction bet
 - [ ] View - Admin screen : Configure user access;
 - [ ] Model - Security : Secure user data; :lock:
 - [ ] Model - Database : Create database;
-- [ ] Tests - Validate login/registration/admin
+- [ ] Tests - Validate login/registration/admin;
+- [ ] MEP/GoLive - Build and Deploy to Android, Web and iOS (if possible);
 
-|Feature "Login" finished :tada: :confetti_ball: |
-|--|
+> **Note:** v0 with all the base code, architecture and structure.
+
+**:tada: :confetti_ball: Feature "Login" finished :tada: :confetti_ball:**
 
 </p>
 </details>
