@@ -1,0 +1,82 @@
+# Notes for Acup-App
+
+Notes, questions, track and references to help me.
+
+## Overview
+
+Multi platform application (iOS, Android, Web) to facilitate the interaction between the acupuncturists and patients containing as main functionality the necessary interaction **forms**.  
+
+**Examples:** 
+- Registration
+- Reason for consultation
+- Medical background
+- Data collection
+- Physical examination
+- Treatment
+
+
+## Technology
+
+- Cross-platform application (Android, iOS, Web)
+- Python 3, Kivy, KivyMD, <database?>, <security?>
+
+## Architecture and Design
+
+- Witch design pattern? MVC, MVVC or MVP ?
+- How to isolate the layers in this architecture ?
+- Learn how to program in TDD !!!
+- What database ? (offline/async) (SqlLite, MongoDB, MySQL)
+- How to implement security (user data)
+- How to implement translation (English, French, Portuguese)
+
+
+
+**Layers**
+
+```mermaid
+  graph LR;
+      a[Presentation];
+      b[Business Logic];
+      c[Data];
+
+      a-->b-->c;
+```
+
+## Functionalities
+
+### Feature "Login"
+
+- [ ] Design : General design of the App;
+  - Dimensions to fit the devices (iPad, celphone and browser);
+  - It needs to work off-line and sync when on WiFi, for exemple;
+  - Architecture diagram and App Mock;
+- [ ] View - Login screen;
+- [ ] View - User form : registration (basic);
+- [ ] View - Admin screen : Configure user access;
+- [ ] Model - Security : Secure user data;
+- [ ] Model - Database : Create database;
+- [ ] Tests - Validate login/registration/admin
+
+|Feature "Login" finished 👍🏼|
+|--|
+
+- [ ] View - Login screen (Refactoring);
+- [ ] 
+
+## Issues
+
+- 
+
+## Links to HELP
+
+### Articles to reed
+- [ ] [Kivy Best Practices](https://climbtheladder.com/10-kivy-best-practices/)
+- [ ] [Login Form using Python and Kivy GUI and MySQL Connector (Tutorial)](https://achrafothman.net/site/login-form-using-python-and-kivy-gui-and-mysql-connector-tutorial/)
+- [ ] [5 Best Database Encryption Tools for 2023](https://www.comparitech.com/net-admin/database-encryption-tools/)
+
+### Reference
+- [WSL]()
+- [Kivy]()
+- [KivyMD]()
+
+
