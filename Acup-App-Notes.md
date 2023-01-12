@@ -1,6 +1,6 @@
 Notes, questions, track and references to help me.
 
-## Overview
+# Overview
 
 Multi platform application (iOS, Android, Web) to facilitate the interaction between the acupuncturists and patients containing as main functionality the necessary interaction **forms**.  
 
@@ -13,12 +13,12 @@ Multi platform application (iOS, Android, Web) to facilitate the interaction bet
 - Treatment
 
 
-## Technology
+# Technology
 
 - Cross-platform application (Android, iOS, Web)
 - Python 3, Kivy, KivyMD, <database?>, <security?>
 
-## Architecture and Design
+# Architecture and Design
 
 - Witch design pattern? MVC, MVVC or MVP ?
 - How to isolate the layers in this architecture ?
@@ -40,42 +40,53 @@ Multi platform application (iOS, Android, Web) to facilitate the interaction bet
       a-->b-->c;
 ```
 
-## Functionalities
+# Functionalities
 
-### Feature "Login"
+<details>
+<summary><b><h4> :trophy: FEATURE : "Login" :point_down: :point_down: :point_down: </h4><b></summary>
+<p>
+Feature "Login" :key:
 
 - [ ] Design : General design of the App;
-  - Dimensions to fit the devices (iPad, celphone and browser);
+  - Dimensions to fit the devices (:iphone: , :computer:, iPad, celphone and browser);
   - It needs to work off-line and sync when on WiFi, for exemple;
   - Architecture diagram and App Mock;
 - [ ] View - Login screen;
 - [ ] View - User form : registration (basic);
 - [ ] View - Admin screen : Configure user access;
-- [ ] Model - Security : Secure user data;
+- [ ] Model - Security : Secure user data; :lock:
 - [ ] Model - Database : Create database;
 - [ ] Tests - Validate login/registration/admin
 
-|Feature "Login" finished 👍🏼|
+|Feature "Login" finished :tada: :confetti_ball: |
 |--|
 
-- [ ] View - Login screen (Refactoring);
+</p>
+</details>
+
+
+- [ ] View - Login screen (Refactoring :recycle:);
 - [ ] 
 
-## Issues
+# Issues :warning:
 
 - 
 
-## Links to HELP
+# Links to HELP
 
-### Articles to reed
+## Articles to reed :bulb:
 - [ ] [Kivy Best Practices](https://climbtheladder.com/10-kivy-best-practices/)
 - [ ] [Login Form using Python and Kivy GUI and MySQL Connector (Tutorial)](https://achrafothman.net/site/login-form-using-python-and-kivy-gui-and-mysql-connector-tutorial/)
 - [ ] [5 Best Database Encryption Tools for 2023](https://www.comparitech.com/net-admin/database-encryption-tools/)
 
-### Reference
+## Reference :books:
 - [WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
 - [Kivy](https://kivy.org/doc/stable/)
 - [KivyMD](https://kivymd.readthedocs.io/en/1.1.1/)
 - [GitHub Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+- [GitHub Markdown emoji](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
 
 
+E la vamos nos... :broom:
+
+:question: ... :bangbang: ... :white_check_mark: ... :heavy_check_mark: ... 
