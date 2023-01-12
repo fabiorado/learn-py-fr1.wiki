@@ -42,16 +42,15 @@ Multi platform application (iOS, Android, Web) to facilitate the interaction bet
 
 # Functionalities
 
-<details>
-<summary><b><h4> :trophy: FEATURE : "Login" :point_down: :point_down: :point_down: </h4><b></summary>
+## Feature: "Login"
+<details><summary><b>:trophy: FEATURE : "Login" :point_down: :point_down: :point_down: <b></summary>
 <p>
-Feature "Login" :key:
 
 - [ ] Design : General design of the App;
   - Dimensions to fit the devices (:iphone: , :computer:, iPad, celphone and browser);
   - It needs to work off-line and sync when on WiFi, for exemple;
   - Architecture diagram and App Mock;
-- [ ] View - Login screen;
+- [ ] View - Login screen; :key:
 - [ ] View - User form : registration (basic);
 - [ ] View - Admin screen : Configure user access;
 - [ ] Model - Security : Secure user data; :lock:
@@ -64,9 +63,26 @@ Feature "Login" :key:
 </p>
 </details>
 
+## Feature: "User Registration"
+<details><summary><b>:trophy: FEATURE : "User Registration" :point_down: :point_down: :point_down: <b></summary>
+<p>
 
-- [ ] View - Login screen (Refactoring :recycle:);
-- [ ] 
+- [ ] :recycle: Refactoring : Login;
+- [ ] Continue...
+
+</p>
+</details>
+
+## Feature: "Generate Report"
+<details><summary><b>:trophy: FEATURE : "Generate Report" :point_down: :point_down: :point_down: <b></summary>
+<p>
+
+- [ ] :recycle: Refactoring : User Registration;
+- [ ] Continue...
+
+</p>
+</details>
+
 
 # Issues :warning:
 
