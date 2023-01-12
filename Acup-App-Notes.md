@@ -75,8 +75,9 @@ Multi platform application (iOS, Android, Web) to facilitate the interaction bet
 - [ ] [5 Best Database Encryption Tools for 2023](https://www.comparitech.com/net-admin/database-encryption-tools/)
 
 ### Reference
-- [WSL]()
-- [Kivy]()
-- [KivyMD]()
+- [WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
+- [Kivy](https://kivy.org/doc/stable/)
+- [KivyMD](https://kivymd.readthedocs.io/en/1.1.1/)
+- [GitHub Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 
