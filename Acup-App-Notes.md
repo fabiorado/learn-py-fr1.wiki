@@ -1,5 +1,3 @@
-# Notes for Acup-App
-
 Notes, questions, track and references to help me.
 
 ## Overview
