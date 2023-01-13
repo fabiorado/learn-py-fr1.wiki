@@ -24,9 +24,9 @@ Multi platform application (iOS, Android, Web) to facilitate the interaction bet
 - How to isolate the layers in this architecture ?
   - 1 package/module per layer (folder) + interfaces (?)
 - Learn how to program in TDD !!!
-- ~~What database ? (offline/async) (SqlLite, MongoDB, MySQL)
-  - Verify : Offline First software engineering principle
-  - Decision: SqlLite~
+- ~~What database ? (offline/async) (SqlLite, MongoDB, MySQL)~~
+  - ~~Verify : Offline First software engineering principle~~
+  - ~~Decision: SqlLite~
 - How to implement security (user data)
   - Encrypt some data in the database and use TLS/SSL to the comunications client/server;
 - How to implement translation (English, French, Portuguese)
