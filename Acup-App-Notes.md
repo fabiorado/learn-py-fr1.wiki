@@ -26,7 +26,7 @@ Multi platform application (iOS, Android, Web) to facilitate the interaction bet
 - Learn how to program in TDD !!!
 - ~~What database ? (offline/async) (SqlLite, MongoDB, MySQL)~~
   - ~~Verify : Offline First software engineering principle~~
-  - ~~Decision: SqlLite~
+  - ~~Decision: SqlLite~~
 - How to implement security (user data)
   - Encrypt some data in the database and use TLS/SSL to the comunications client/server;
 - How to implement translation (English, French, Portuguese)
