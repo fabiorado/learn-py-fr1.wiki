@@ -16,17 +16,19 @@ Multi platform application (iOS, Android, Web) to facilitate the interaction bet
 # Technology
 
 - Cross-platform application (Android, iOS, Web)
-- Python 3, Kivy, KivyMD, <database?>, <security?>
+- Python 3, Kivy, KivyMD, SqlLite, <security?>
 
 # Architecture and Design
 
 - Witch design pattern? MVC, MVVC or MVP ?
 - How to isolate the layers in this architecture ?
+  - 1 package/module per layer (folder) + interfaces (?)
 - Learn how to program in TDD !!!
-- What database ? (offline/async) (SqlLite, MongoDB, MySQL)
+- ~~What database ? (offline/async) (SqlLite, MongoDB, MySQL)
   - Verify : Offline First software engineering principle
-  - 
+  - Decision: SqlLite~
 - How to implement security (user data)
+  - Encrypt some data in the database and use TLS/SSL to the comunications client/server;
 - How to implement translation (English, French, Portuguese)
 
 
@@ -98,6 +100,9 @@ Multi platform application (iOS, Android, Web) to facilitate the interaction bet
 - [ ] [Kivy Best Practices](https://climbtheladder.com/10-kivy-best-practices/)
 - [ ] [Login Form using Python and Kivy GUI and MySQL Connector (Tutorial)](https://achrafothman.net/site/login-form-using-python-and-kivy-gui-and-mysql-connector-tutorial/)
 - [ ] [5 Best Database Encryption Tools for 2023](https://www.comparitech.com/net-admin/database-encryption-tools/)
+
+- [ ] [KivyMD Login example](https://www.youtube.com/watch?v=ixQA1j8IXn4)
+- [ ] [Ecrypted Chat in Python](https://www.youtube.com/watch?v=U_Q1vqaJi34)
 
 ## Reference :books:
 - [WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
